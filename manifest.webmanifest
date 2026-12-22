@@ -1,0 +1,84 @@
+{
+ "id": "/",
+ "name": "Howzat \u00b7 No-login cricket scoring",
+ "short_name": "Howzat",
+ "description": "Ball-by-ball cricket scoring, live match code, tournaments, stats and PDF scorecards. Works offline. No login.",
+ "lang": "en",
+ "dir": "ltr",
+ "start_url": "./?source=pwa",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "orientation": "any",
+ "background_color": "#080C18",
+ "theme_color": "#080C18",
+ "categories": [
+  "sports",
+  "utilities"
+ ],
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "New match",
+   "short_name": "New match",
+   "url": "./#/new",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Players",
+   "short_name": "Players",
+   "url": "./#/players",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Matches",
+   "short_name": "Matches",
+   "url": "./#/matches",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
